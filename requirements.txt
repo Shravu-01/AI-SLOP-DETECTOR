@@ -1,0 +1,10 @@
+flask
+transformers
+torch
+datasets
+scikit-learn
+beautifulsoup4
+requests
+python-dotenv
+accelerate
+numpy
